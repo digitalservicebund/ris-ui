@@ -24,7 +24,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Detect secrets in incoming commits with Talisman
-        uses: digitalservicebund/talisman-secrets-scan-action@d6e690343b2689fc07688b7915bc42efc1b3f1fa
+        uses: digitalservicebund/talisman-secrets-scan-action@81cc5b6fcbfc8ceae7df356f18713315038fb6a2
 
   # Trivy Vulnerability Scan
   trivy-scan:
